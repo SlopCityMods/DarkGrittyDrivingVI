@@ -1,4 +1,6 @@
-# DarkGrittyDrivingVI 1.2
+# DarkGrittyDrivingVI
+
+https://github.com/user-attachments/assets/c0326337-268c-41d1-9dfe-74215769c8cd
 
 GTA 4's car physics and spoken GPS in GTA 6.
 
