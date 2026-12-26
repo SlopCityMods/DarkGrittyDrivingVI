@@ -13,8 +13,7 @@ GTA 4's car physics and spoken GPS in GTA 6.
 
 1. Close the game.
 2. Copy the folders `plugins`, `scripts` and `DarkGrittyDrivingVI` into the game folder, say  `vodka.exe` as an example. Say yes to merging folders.
-3. If you had it under an older name, take these out: `Gta4Pack.asi`, `Gta4CarPhysics.asi` and `VoiceGps.asi` from `plugins`, and `gta4-car-physics.luau` from `scripts`.
-4. Start the game.
+3. Start the game.
 
 ## Settings
 
